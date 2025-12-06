@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Screenshot</title>
+  </head>
+  <body>
+    <form action="/getscreenshot" method="POST">
+      <input type="text" name="url" />
+      <input type="radio" name="screenshotType" value="image" checked /> image
+      <input type="radio" name="screenshotType" value="pdf" /> pdf
+      <button type="submit">Screenshot</button>
+    </form>
+
+    <script src="./index.js"></script>
+  </body>
+</html>
